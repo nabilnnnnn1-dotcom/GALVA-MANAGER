@@ -1,0 +1,18 @@
+GALVA MANAGER — Version initiale de consultation
+
+Cette version est un prototype Windows en lecture seule qui classe les feuilles Excel reçues par rubriques et permet d'en consulter un aperçu.
+
+Installation:
+1. Installer Python 3 depuis python.org (cocher "Add Python to PATH").
+2. Ouvrir le dossier GALVA_MANAGER_Premiere_Version.
+3. Double-cliquer sur INSTALLER.bat.
+4. Double-cliquer sur LANCER.bat.
+
+Pour créer un fichier EXE plus tard:
+- Le prototype doit d'abord être validé.
+- L'emballage EXE pourra ensuite être réalisé avec PyInstaller.
+
+Important:
+- Les fichiers Excel originaux sont copiés dans le dossier data.
+- Le prototype ne modifie pas les classeurs.
+- Certaines feuilles sont provisoirement classées; le classement sera validé avec vous.

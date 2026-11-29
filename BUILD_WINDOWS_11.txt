@@ -1,0 +1,18 @@
+GALVA MANAGER — génération de l'installateur Windows 11
+
+Ce dossier contient le prototype actuel et les six classeurs Excel originaux.
+Le fichier GALVA_MANAGER_Setup.exe n'est PAS encore compilé dans cette archive.
+
+Pour obtenir l'installateur :
+1. Créer un dépôt GitHub et y téléverser le contenu de ce dossier.
+2. Ouvrir l'onglet Actions du dépôt.
+3. Choisir « Build GALVA MANAGER for Windows 11 ».
+4. Cliquer « Run workflow » et attendre la fin du traitement.
+5. Télécharger l'artefact « GALVA_MANAGER_Setup_Windows11 » : il contient GALVA_MANAGER_Setup.exe.
+
+Le workflow compile sur un runner Windows et embarque Python dans l'application.
+Le PC qui installe le logiciel n'aura pas besoin d'installer Python.
+
+Important : cette version est un prototype de consultation des feuilles Excel en lecture seule.
+Elle ne constitue pas encore le système complet de gestion industrielle demandé.
+Les classeurs source ne sont pas modifiés.
